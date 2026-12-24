@@ -22,7 +22,7 @@ Get the newest installer from the **Releases** page (right side of this page):
 
 Right-click the Jarvis icon in the system tray, next to the clock:
 
-- **Settings...**: microphone, the orb, follow-up listening, spoken replies, AI answers, and your own **Google Gemini API key**.
+- **Settings...**: microphone, the orb, your own pictures instead of the orb (one static picture and one for listening), follow-up listening, spoken replies, AI answers, and your own **Google Gemini API key**.
 - **Quit Jarvis**.
 
 No key is needed for basic commands. For AI answers, make a free key at https://aistudio.google.com/app/apikey and paste it in Settings.
